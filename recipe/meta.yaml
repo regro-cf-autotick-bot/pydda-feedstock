@@ -1,5 +1,5 @@
 {% set name = "pydda" %}
-{% set version = "2.4.1" %}
+{% set version = "2.5.0" %}
 {% set python_min = "3.9" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: e02c34bf9cf6dd635debad091d071af1904389d45d86ed8bb6d136f1c57220d8
+  sha256: 7da2604532535cc336b50e4c8755e8b3db7946b449bb909b0be8c5067cda450f
 
 build:
   noarch: python
