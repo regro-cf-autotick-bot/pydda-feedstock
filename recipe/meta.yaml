@@ -37,6 +37,7 @@ test:
     - pytest
     - python {{ python_min }}
     - distributed
+    - xorg-x11-server-xvfb
     - cfgrib
   imports:
     - pydda
